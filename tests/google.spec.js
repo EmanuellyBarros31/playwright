@@ -10,13 +10,13 @@ test('login no google', async ({ page }) => {
 
     const inputEmail = page.locator('#login-username');
     
-    await inputEmail.fill('barrosemanuelly338@gmail.com');
+    await inputEmail.fill('');
 
 
     const inputSenha = page.locator('#login-password');
 
 
-    await inputSenha.fill('Manu@1310');
+    await inputSenha.fill('');
 
    await page.waitForTimeout(5000);
     await page.screenshot({ path: 'conta_roblox.png', fullPage: true });
